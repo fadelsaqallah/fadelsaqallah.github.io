@@ -126,6 +126,7 @@ header nav a{text-decoration:none;padding:10px 0;font-weight:500}header nav a:ho
 
 <style>
 .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px;margin-bottom:28px}
+.note{color:var(--soft);margin-top:8px;max-width:56ch}
 .fil{display:flex;flex-wrap:wrap;gap:8px}
 .fil button{border:0;background:none;box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--ink) 35%,transparent);border-radius:99px;min-height:44px;padding:4px 20px;font-weight:500}
 .fil [aria-pressed=true]{background:var(--ink);color:var(--bg);box-shadow:none}
@@ -149,7 +150,7 @@ dialog[open]{animation:up .45s cubic-bezier(.2,.9,.2,1)}
 </style>
 <section class="band" id="work"><div class="in">
   <div class="top">
-    <h2><span lang="ar">أعمال مختارة</span><span lang="en">Selected work</span></h2>
+    <div><h2><span lang="ar">أعمال مختارة</span><span lang="en">Selected work</span></h2><p class="note"><span lang="ar">هذه أعمال من بداياتي، وأطوّر مهارتي مع كل مشروع جديد.</span><span lang="en">These are early works from the start of my journey, and I get better with every new project.</span></p></div>
     <div class="fil" id="fil"></div>
   </div>
   <div id="wall"></div>
